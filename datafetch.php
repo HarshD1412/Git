@@ -24,12 +24,12 @@ if(!$row){
 }
 
 else if($username!=$row['username'] or $password!=$row['password']){
-    echo "<script>alert('mismatch');
+    echo "<script>alert('mismatched');
     window.location.href = 'http://localhost/Internship/index.php';
     </script>";
 }
 else if($username==$row['username'] and $password==$row['password']){
-    echo "<script>alert('succesful');
+    echo "<script>alert('succesfully');
     window.location.href = 'http://localhost/Internship/index.php';
     </script>";
 }

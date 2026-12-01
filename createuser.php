@@ -21,10 +21,10 @@ session_start();
   
        <div class="mb-3">
         
-          <label for="username" class="form-label"><b>Username</b></label>
+          <label for="username" class="form-label"><b>Username daalo</b></label>
             <input type="text" placeholder="Enter Username" class="form-control" id="username" name="username" required><br><br>
 
-          <label for="password" class="form-label"><b>Password</b></label>
+          <label for="password" class="form-label"><b>Password daalo</b></label>
           <input type="password" placeholder="Enter Password" class="form-control" id="password" name="password" required><br><br>
       
           <button type="submit" name="register" class="btn btn-primary">register</button>
